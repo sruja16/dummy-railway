@@ -1,0 +1,24 @@
+name: rail_aid
+description: A minimal scaffold of RailAid Flutter app (Firebase-ready)
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+  shared_preferences: ^2.0.15
+  http: ^0.13.5
+  image_picker: ^0.8.6
+  flutter_local_notifications: ^9.8.0
+  geolocator: ^9.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
